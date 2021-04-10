@@ -14,6 +14,19 @@ Die Datei `auth.txt` wird nicht automatisch angelegt. Sie ist nicht einmal notwe
 
 # Starten
 
-Gamcro ist ein Programm ohne grafische Benutzeroberfläche (GUI), es läuft also in einem Terminal(-fenster). Auf dem Rechner auf dem Gamcro läuft braucht man keine GUI, man Benutzt Gamcro ja über den Browser von einem anderen Rechner aus.
+Gamcro ist ein Programm ohne grafische Benutzeroberfläche (GUI), es läuft also in einem Terminal(-fenster). Auf dem Rechner auf dem Gamcro läuft braucht man keine GUI, man Benutzt Gamcro ja über den Browser von einem anderen Rechner aus. Gestartet wird es wie gewohnt aus dem Teminal. Wenn die Dateien `cert.pem` und `key.pem` angelegt werden, dann landen die im aktuelle Arbeitsverzeichnis. Es empfiehlt sich also, vor dem Start mit `cd` in das Gamcro Verzeichnis, das Du wahrscheinlich angelegt hast, zu wechseln.
+
+Unter Windows kann man Gamcro einfach durch einen Doppel-Klick starten. Dann wird Windows erst mal warnen, dass Du ein nicht 
+signiertes Programm startest. Grundsätzlich ist das eine ernstzunehmende Warnung! Wenn Du `gamcro.exe` über den obigen Link von Github geladen und dabei darauf geachtet hast, dass sowohl Github als auch der Download sicher waren, also über **https://…** mit dem Bowerser Symbol für eine sichere Verbindung gelaufen ist, dann kannst Du sehr sicher sein, dass das Programm OK ist. (Es könnte natürlich immer noch sein, dass Github gehackt wurde…) Wenn Github nicht gehackt wurde, starte Gamcro trotz der Windows Warnung.
+
+Nach dem Start taucht ein Terminal Fenster auf, dass folgendes Zeigt:
+
+![Gamcro Verzeichnis](https://github.com/CmdrVasquess/gamcro/blob/main/doc/1st_start.png)
+
+Gamcro benötigt einen Benutzer und ein Passwort, die abgefragt werden, wenn Du mit dem Browser auf die Web GUI zugreifen möchtest. Weil nichts weiter konfiguriert wurde fragt Gamcro, dass Du beides im Terminal Fenster eingibst. Das Password musst 2× blind eingegeben werden, ein wenig paranoid aber auch bewährt bei Terminal Anwendungen.
+
+Beim ersten Start wird sich die Windows Firewall melden, weil Gamcro auf das Netzwerk zugreifen will. Ohne Netzwerk funktioniert Gamcro nicht sinnvoll. Deswegen muss man auch hier zustimmen. Dann aber sollte das Terminal Fenster so aussehen:
+
+
 
 …TODO…
