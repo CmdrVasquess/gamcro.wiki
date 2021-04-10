@@ -27,6 +27,8 @@ Gamcro benötigt einen Benutzer und ein Passwort, die abgefragt werden, wenn Du 
 
 Beim ersten Start wird sich die Windows Firewall melden, weil Gamcro auf das Netzwerk zugreifen will. Ohne Netzwerk funktioniert Gamcro nicht sinnvoll. Deswegen muss man auch hier zustimmen. Dann aber sollte das Terminal Fenster so aussehen:
 
+![Gamcro Verzeichnis](https://github.com/CmdrVasquess/gamcro/blob/main/doc/upnrunning.png)
 
+# Die Web UI aufrufen
 
 …TODO…
