@@ -23,11 +23,17 @@ Nach dem Start taucht ein Terminal Fenster auf, dass folgendes Zeigt:
 
 ![Gamcro Verzeichnis](https://github.com/CmdrVasquess/gamcro/blob/main/doc/1st_start.png)
 
-Gamcro benötigt einen Benutzer und ein Passwort, die abgefragt werden, wenn Du mit dem Browser auf die Web GUI zugreifen möchtest. Weil nichts weiter konfiguriert wurde fragt Gamcro, dass Du beides im Terminal Fenster eingibst. Das Password musst 2× blind eingegeben werden, ein wenig paranoid aber auch bewährt bei Terminal Anwendungen.
+Gamcro benötigt einen Benutzer und ein Passwort, die abgefragt werden, wenn Du mit dem Browser auf die Web GUI zugreifen möchtest. Weil nichts weiter konfiguriert wurde fragt Gamcro, dass Du beides im Terminal Fenster eingibst, z.B. den Benutzer `MaxMustermann` mit dem Passwort `schlechtespasswort`. Das Password musst 2× blind eingegeben werden, ein wenig paranoid aber auch bewährt bei Terminal Anwendungen.
 
 Beim ersten Start wird sich die Windows Firewall melden, weil Gamcro auf das Netzwerk zugreifen will. Ohne Netzwerk funktioniert Gamcro nicht sinnvoll. Deswegen muss man auch hier zustimmen. Dann aber sollte das Terminal Fenster so aussehen:
 
 ![Gamcro Verzeichnis](https://github.com/CmdrVasquess/gamcro/blob/main/doc/upnrunning.png)
+
+Damit läuft Gamcro erst mal. Die Sicherheitswarnung und die Firewall-Freischaltung sollten beim nächsten Start nicht mehr auftauchen. Benutzername und Password sind aber nirgends gespeichert und müssen beim nächsten Start wieder eingegeben werden. Wie man das ändern kann wird im nächsten Unterabschnitt beschrieben. Wer erst mal weiter ausprobieren will, kann beim Abschnitt _Die Web UI aufrufen_ weiter lesen.  
+
+## Benutzername und Password dauerhaft festlegen
+
+…TODO…
 
 # Die Web UI aufrufen
 
