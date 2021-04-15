@@ -35,6 +35,6 @@ Damit läuft Gamcro erst mal. Die Sicherheitswarnung und die Firewall-Freischalt
 
 …TODO…
 
-# Die Web UI aufrufen
+# Die Web GUI aufrufen
 
-…TODO…
+Gamcro hat eine Benutzeroberfläche die über jeden modernen Web Browser genutzt werden kann. Weil Gamcro auf einem Rechner in Deinem Netzwerk läuft ist die Adresse, mit der man Gamcro im Browser aufruft etwas ungewöhnlich. Statt eines vergleichsweise leserlichen Namens, wie z.B. bei `https://github.com/`, besteht die Adresse aus Zahlen. Im Bild oben ist das `https://192.168.122.73:9420/` — nicht sehr schön. Aber wenn man die Web GUI einmal im Browser geöffnet hat, kann man sich ein Lesezeichen anlegen und kann damit leicht wie der darauf zugreifen.
