@@ -10,7 +10,7 @@ Keine! Ich möchte mich nicht mit Administratorrechten in Deinen Computer reinh�
 
 Die beiden Dateien `cert.pem` und `key.pem` werden für eine verschlüsselte Verbindung vom Web Browser zu Gamcro benötigt. Wenn beide fehlen, legt Gamcro die Dateien neu an. Der Browser wird dann feststellen, dass sich das Zertifikat der Gamcro Web UI geändert hat und warnen. Dazu später mehr.
 
-Die Datei `auth.txt` wird nicht automatisch angelegt. Sie ist nicht einmal notwendig aber sie ist praktisch, wenn man den User und das Password für die Web GUI nicht jedes mal von Hand eingeben möchte, wenn Gamcro startet. Aber auch dazu später mehr.
+Die Datei `auth.txt` wird nicht automatisch angelegt. Sie ist nicht einmal notwendig aber sie ist praktisch, wenn man den User und das Password für die Web GUI nicht bei jedem Start von Gamcro von Hand eingeben möchte. Aber auch dazu später mehr.
 
 # Starten
 
@@ -25,7 +25,7 @@ Nach dem Start taucht ein Terminal Fenster auf, dass folgendes Zeigt:
 
 Gamcro benötigt einen Benutzer und ein Passwort, die abgefragt werden, wenn Du mit dem Browser auf die Web GUI zugreifen möchtest. Weil nichts weiter konfiguriert wurde fragt Gamcro, dass Du beides im Terminal Fenster eingibst, z.B. den Benutzer `MaxMustermann` mit dem Passwort `schlechtespasswort`. Das Password musst 2× blind eingegeben werden, ein wenig paranoid aber auch bewährt bei Terminal Anwendungen.
 
-Beim ersten Start wird sich die Windows Firewall melden, weil Gamcro auf das Netzwerk zugreifen will. Ohne Netzwerk funktioniert Gamcro nicht sinnvoll. Deswegen muss man auch hier zustimmen. Dann aber sollte das Terminal Fenster so aussehen:
+Beim ersten Start wird sich die Windows Firewall melden, weil Gamcro auf das Netzwerk zugreifen will. Ohne Netzwerk funktioniert Gamcro nicht sinnvoll. Deswegen muss man auch hier zustimmen. Dann aber sollte das Terminal Fenster ungefähr so aussehen:
 
 ![Gamcro Verzeichnis](https://github.com/CmdrVasquess/gamcro/blob/main/doc/upnrunning.png)
 
@@ -37,4 +37,10 @@ Damit läuft Gamcro erst mal. Die Sicherheitswarnung und die Firewall-Freischalt
 
 # Die Web GUI aufrufen
 
-Gamcro hat eine Benutzeroberfläche die über jeden modernen Web Browser genutzt werden kann. Weil Gamcro auf einem Rechner in Deinem Netzwerk läuft ist die Adresse, mit der man Gamcro im Browser aufruft etwas ungewöhnlich. Statt eines vergleichsweise leserlichen Namens, wie z.B. bei `https://github.com/`, besteht die Adresse aus Zahlen. Im Bild oben ist das `https://192.168.122.73:9420/` — nicht sehr schön. Aber wenn man die Web GUI einmal im Browser geöffnet hat, kann man sich ein Lesezeichen anlegen und kann damit leicht wieder auf die Web GUI zugreifen.
+Gamcro hat eine Benutzeroberfläche die über jeden modernen Web Browser genutzt werden kann. Weil Gamcro auf einem Rechner in Deinem Netzwerk läuft, ist die Adresse, mit der man Gamcro im Browser aufruft etwas ungewöhnlich. Statt eines vergleichsweise leserlichen Namens, wie z.B. bei `https://github.com/`, besteht die Adresse aus Zahlen. Im Bild oben ist das `https://192.168.122.73:9420/` — nicht sehr schön. Aber wenn man die Web GUI einmal im Browser geöffnet hat, kann man sich ein Lesezeichen anlegen und darüber leicht wieder auf die Web GUI zugreifen.
+
+Wer ein Tablet oder ein Smart Phone mit QR-Code Scanner benutzt, kann sich im Terminal einen QR-Code ausgeben lassen, der es einem noch einfacher macht, sich mit der Web GUI zu verbinden. Für die Anzeige des QR-Codes muss man beim Start das Flag `-qr` verwenden.
+
+Beim Basic Auth login wird als Web Seite (Realm), bei der man sich anmeldet, nun ein zufälliger Code angezeigt, den man mit der Ausgabe im Terminal vergleichen kann. Damit kann man noch sicherer sein, dass man sich mit dem richtigen Gamcro Server verbindet.
+
+![Gamcro Realm abgleichen](https://github.com/CmdrVasquess/gamcro/blob/main/doc/gamcro-realm.png)
