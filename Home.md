@@ -1,4 +1,4 @@
 Welcome to the Gamcro wiki!
 
-* User Manual
+* [User Manual](UserManual)
 * [Bedienungsanleitung](Bedienungsanleitung)
