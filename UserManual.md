@@ -2,14 +2,14 @@
 
 Gamcro is provided as a 64-bit Linux version and as a 64-bit Windows version. In addition to the original terminal version, there is now also a GUI version for both operating systems whose name ends in 'w'. The following Gamcro versions are available for download:
 
-- `gamcro.exe` – Windows terminal version
-- `gamcro` – Linux terminal version
-- `gamcrow.exe` – Windows GUI version
-- `gamcrow` – Linux GUI version
+- `gamcro.zip` – Windows terminal version
+- `gamcro.gz` – Linux terminal version
+- `gamcrow.zip` – Windows GUI version
+- `gamcrow.gz` – Linux GUI version
 
 The terminal version has a lower memory requirement and makes fewer demands on the operating system. The GUI is based on the platform-independent GUI toolkit "fyne". As a result, the operating system has to fulfil higher - but today not unusual - requirements. I.W. it is about OpenGL. If this is not the case, one can always fall back on the terminal version. Both provide the same functionality and are ultimately operated via a web browser, so that the actual use is the same. Only the start-up differs.
 
-_Download: [Alle Releases](https://github.com/CmdrVasquess/gamcro/releases)_ 
+_Download: [All Releases](https://github.com/CmdrVasquess/gamcro/releases)_ 
 
 ## Verify Download
 
